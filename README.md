@@ -1,4 +1,4 @@
-# Clinical Trial Site Finder
+# 9owls, Inc.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,109 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clinical Trial Site Finder is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://9owls.com/
+9owls, Inc. provides compliance checking agents that evaluate files, deadlines, and public records against US federal regulations. Their suite includes tools for Medicare hospice caps, OIG exclusions, No Surprises Act, flood insurance, FDA, OSHA, EPA, FMCSA, SEC, FERC, ERISA, and H-1B compliance, accessible via HTTP, MCP, or A2A with payment options including USDC or card. The platform also offers AI developer tools and the ZUQ service for converting content into narrated videos or training courses.
+
+**Areas:** Compliance · Federal Rules · AI Agents · Finance · Data Security · Energy
+
+## 9owls, Inc. on APIs.io
+
+Everything profiled for 9owls, Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/9owls-com/](https://apis.io/providers/9owls-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [9owls Agents API](https://apis.io/apis/9owls-com/9owls-agents-api/) — API for 9owls compliance agents and tools.
+- [9owls agents, direct service Api API](https://apis.io/apis/9owls-com/9owls-agents-direct-service-api-api/) — Ways to pay (price of USD 0.50 or more): USDC on Base, x402 version 2 (eip155:8453): POST to https://direct.x402.9owls.com/p/SLUG/v1/run, sign the offer,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [9owls, Inc. API Rules](https://apis.io/rules/9owls-com/9owls-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [9owls, Inc. Domain Security](https://apis.io/security/9owls-com/9owls-com-domain-security/)
+- [9owls, Inc. Vulnerability Disclosure](https://apis.io/security/9owls-com/9owls-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [9owls, Inc. Plans Pricing](https://apis.io/plans/9owls-com/9owls-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://9owls.com/)
+- [API reference](https://www.9owls.com/docs/)
+- [Pricing](https://www.9owls.com/pricing/)
+- [Changelog](https://www.9owls.com/changelog/)
+- [Terms of service](https://www.9owls.com/legal/terms/)
+- [Privacy policy](https://www.9owls.com/legal/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 38.7** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 28.6 |
+| Contract governance | 65.5 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 19.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 20.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/9owls-com/](https://apis.io/providers/9owls-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 9owls, Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/9owls-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
